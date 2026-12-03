@@ -59,7 +59,7 @@ sudo tee /etc/docker/daemon.json <<EOF
     "https-proxy": "http://127.0.0.1:17890",
     "no-proxy": "localhost,127.0.0.0/8"
   },
-    "default-address-pools": [
+  "default-address-pools": [
     {
       "base": "10.200.0.0/16",
       "size": 24
