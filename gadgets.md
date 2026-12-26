@@ -197,3 +197,18 @@ curl -L https://github.com/ryanoasis/nerd-fonts/releases/download/v3.4.0/FiraCod
 fc-cache -fv
 fc-list | grep "Nerd"
 ```
+
+## WezTerm
+
+```bash
+curl -fsSL https://apt.fury.io/wez/gpg.key \
+  | sudo gpg --dearmor --yes -o /etc/apt/keyrings/wezterm-fury.gpg
+
+sudo tee /etc/apt/sources.list.d/wezterm.sources <<EOF
+Types: deb
+URIs: https://apt.fury.io/wez/
+Suites: *
+Components: *
+Signed-By: /etc/apt/keyrings/wezterm-fury.gpg
+EOF
+```
