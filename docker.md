@@ -4,7 +4,7 @@
 
 ```bash
 # debian-based distros
-export DOCKER_CE=https://mirrors.ustc.edu.cn/docker-ce
+export DOCKER_CE=https://mirrors.cernet.edu.cn/docker-ce
 sudo apt-get update
 sudo apt-get install -y ca-certificates curl gnupg lsb-release
 sudo mkdir -p /etc/apt/keyrings
@@ -21,7 +21,7 @@ sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plug
 
 ```bash
 # rhel
-export DOCKER_CE=https://mirrors.ustc.edu.cn/docker-ce/
+export DOCKER_CE=https://mirrors.cernet.edu.cn/docker-ce
 sudo dnf -y install dnf-plugins-core
 sudo dnf config-manager --add-repo ${DOCKER_CE}/linux/rhel/docker-ce.repo
 sudo dnf install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
