@@ -17,7 +17,7 @@ sh <(curl --proto '=https' --tlsv1.2 -L https://mirrors.tuna.tsinghua.edu.cn/nix
 ```bash
 # 单独安装的 Nix
 sudo tee -a /etc/nix/nix.conf <<EOF
-substituters = https://mirrors.tuna.tsinghua.edu.cn/nix-channels/store https://cache.nixos.org
+substituters = https://mirrors.cernet.edu.cn/nix-channels/store https://cache.nixos.org/
 trusted-public-keys = cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=
 EOF
 ```
@@ -27,7 +27,7 @@ EOF
 sudo tee /etc/nixos/configuration.nix <<EOF
 { config, lib, pkgs, ... }:
 {
-  nix.settings.substituters = [ "https://mirror.sjtu.edu.cn/nix-channels/store" ];
+  nix.settings.substituters = [ "https://mirrors.cernet.edu.cn/nix-channels/store" ];
 }
 EOF
 ```
@@ -37,7 +37,7 @@ EOF
 tee $HOME/.nixpkgs/darwin-configuration.nix <<EOF
 { config, lib, pkgs, ... }:
 {
-  nix.settings.substituters = [ "https://mirror.sjtu.edu.cn/nix-channels/store" ];
+  nix.settings.substituters = [ "https://mirrors.cernet.edu.cn/nix-channels/store" ];
 }
 EOF
 ```
