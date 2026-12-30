@@ -21,7 +21,7 @@ EOF
 sudo apt install flatpak
 sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo  # require restart
 # sudo flatpak remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo
-sudo flatpak remote-modify flathub --url=https://mirrors.ustc.edu.cn/flathub
+sudo flatpak remote-modify flathub --url=https://mirrors.cernet.edu.cn/flathub
 sudo flatpak remote-modify flathub --url=https://dl.flathub.org/repo  # reset
 
 # optional
